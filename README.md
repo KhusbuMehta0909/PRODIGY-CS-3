@@ -54,7 +54,7 @@ Each satisfied condition increases the strength score by one point.
 2. Open the project folder in a code editor or terminal.
 3. Run the Python file:
 
-`python password_checker.py`
+`task3.py`
 
 4. Enter a password when prompted.
 5. View the password strength result and suggestions.
